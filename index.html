@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>استضافة المواقع والدومينات</title>
+    <style>
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #222;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.7;
+        }
+
+        .box {
+            width: 85%;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border: 1px solid #ccc;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1a237e;
+            font-size: 24px;
+        }
+
+        h2 {
+            color: #0d47a1;
+            font-size: 20px;
+            margin-top: 22px;
+        }
+
+        h3 {
+            color: #333;
+            font-size: 17px;
+            margin-top: 15px;
+        }
+
+        p {
+            font-size: 15px;
+        }
+
+        table {
+            width: 90%;
+            margin: 15px auto;
+            border-collapse: collapse;
+            text-align: center;
+            font-size: 15px;
+        }
+
+        th, td {
+            border: 1px solid #444;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #d9ecff;
+        }
+
+        .img-box {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        .img-box img {
+            width: 380px;
+            max-width: 100%;
+        }
+
+        .btns {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            background-color: #1a237e;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            font-size: 14px;
+            cursor: pointer;
+            margin: 3px;
+        }
+
+        .btn:hover {
+            background-color: #283593;
+        }
+
+        #msg {
+            display: none;
+            margin-top: 10px;
+            padding: 8px;
+            background-color: #e3f2fd;
+            border: 1px solid #1a237e;
+            color: #1a237e;
+            text-align: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="btns">
+            <button class="btn" onclick="welcomeMsg()">رسالة ترحيب</button>
+            <button class="btn" onclick="changeColor()">تغيير لون الخلفية</button>
+            <div id="msg"></div>
+        </div>
+
+        <h2>بيانات الطالبة</h2>
+        <table>
+            <tr>
+                <th>الاسم</th>
+                <th>الرقم الجامعي</th>
+                <th>عنوان البحث</th>
+            </tr>
+            <tr>
+                <td>سلوى منصور عبدالكريم حشاد</td>
+                <td>2500613</td>
+                <td>استضافة المواقع والدومينات</td>
+            </tr>
+        </table>
+
+        <h1>المفهوم والأهمية للدومينات واستضافة المواقع</h1>
+
+        <div class="img-box">
+            <img src="c:\Users\everest\Downloads\domain.png.jpeg" alt="صورة توضح الدومين">
+        </div>
+
+        <h2>المقدمة</h2>
+        <p>
+            أي موقع على الإنترنت بيحتاج حاجتين أساسيتين عشان يشتغل: اسم نطاق (Domain) يكتبُه الزائر في المتصفح، واستضافة (Hosting) تتحفظ عليها ملفات الموقع على سيرفر شغال طول الوقت.
+            <br>
+            في البحث ده هنشرح معنى الدومين والاستضافة، وازاي نظام DNS بيربط بينهم، وأنواع الاستضافة، وخطوات رفع موقع عملياً.
+        </p>
+
+        <h2>عرض الموضوع</h2>
+
+        <h3>أولاً: المفهوم والأهمية</h3>
+        <p>
+            <b>1- اسم النطاق (Domain Name):</b> هو العنوان النصي للموقع زي example.com، وده بيسهّل على الناس يدخلوا الموقع بدل حفظ رقم الـ IP الصعب.
+            <br>
+            <b>2- استضافة المواقع (Web Hosting):</b> هي مساحة على سيرفر متصل بالإنترنت بتتشال عليها ملفات الموقع (HTML, CSS, صور، قواعد بيانات) عشان يفضل شغال 24 ساعة.
+        </p>
+
+        <h3>ثانياً: كيفية عمل النظام الربطي (DNS)</h3>
+        <p>
+            لما تكتب اسم موقع في المتصفح بيحصل الآتي:
+            <br>
+            1. المتصفح يبعت طلب DNS يسأل عن عنوان الـ IP الخاص بالدومين.
+            <br>
+            2. يتم توجيه الطلب للسيرفر اللي عليه الموقع حسب سجلات التوجيه.
+            <br>
+            3. السيرفر يجهز الملفات والبيانات المطلوبة.
+            <br>
+            4. المتصفح يستلم الملفات ويعرض الصفحة قدامك.
+        </p>
+
+        <h3>ثالثاً: أنواع استضافة المواقع</h3>
+        <p>
+            <b>- الاستضافة المشتركة (Shared):</b> أكتر من موقع على نفس السيرفر وبنفس الموارد، مناسبة للمواقع الصغيرة والمشاريع.
+            <br>
+            <b>- الخادم الافتراضي (VPS):</b> تقسيم السيرفر لأجزاء مستقلة بموارد مضمونة لمواقع متوسطة.
+            <br>
+            <b>- الاستضافة السحابية (Cloud):</b> توزيع الموقع على أكتر من سيرفر لتقليل احتمالية توقفه.
+            <br>
+            <b>- الخادم المخصص (Dedicated):</b> سيرفر كامل لموقع واحد فقط، مناسب للمواقع الكبيرة جداً.
+        </p>
+
+        <h3>رابعاً: مكونات أسماء النطاقات</h3>
+        <p>
+            <b>- النطاق الأعلى العام (gTLD):</b> زي .com و .org و .edu.
+            <br>
+            <b>- نطاقات الدول (ccTLD):</b> زي .eg لمصر و .sa للسعودية.
+            <br>
+            <b>- النطاق الفرعي (Subdomain):</b> زي blog.example.com لتقسيم أقسام الموقع.
+        </p>
+
+        <h3>خامساً: معايير اختيار الاستضافة والدومين</h3>
+        <p>
+            1. نسبة التشغيل (Uptime): يفضل تكون 99.9% أو أعلى.
+            <br>
+            2. الأمان: وجود شهادة SSL ونسخ احتياطي.
+            <br>
+            3. السرعة: استخدام أقراص تخزين سريعة زي SSD.
+            <br>
+            4. الدعم الفني: وجود دعم يرد بسرعة وقت المشاكل.
+        </p>
+
+        <h3>سادساً: خطوات شراء ونشر موقع</h3>
+        <p>
+            1. حجز اسم الدومين والتأكد إنه متاح.
+            <br>
+            2. شراء خطة الاستضافة المناسبة.
+            <br>
+            3. ربط الدومين بالاستضافة عن طريق Name Servers.
+            <br>
+            4. رفع ملفات الموقع وتفعيل SSL.
+        </p>
+
+        <h2>جدول المقارنة</h2>
+        <table>
+            <tr>
+                <th>وجه المقارنة</th>
+                <th>اسم النطاق (Domain Name)</th>
+                <th>استضافة المواقع (Web Hosting)</th>
+            </tr>
+            <tr>
+                <td><b>المفهوم</b></td>
+                <td>العنوان اللي بيكتبه المستخدم للوصول للموقع</td>
+                <td>المساحة اللي بتتخزن عليها ملفات الموقع</td>
+            </tr>
+            <tr>
+                <td><b>التشبيه</b></td>
+                <td>عنوان البيت (الشارع ورقم البيت)</td>
+                <td>البيت نفسه أو الأرض اللي مبني عليها</td>
+            </tr>
+            <tr>
+                <td><b>الوظيفة</b></td>
+                <td>إرشاد المتصفح لمكان السيرفر</td>
+                <td>تخزين وتشغيل ملفات وبيانات الموقع</td>
+            </tr>
+        </table>
+
+        <h2>الخاتمة</h2>
+        <p>
+            الدومين والاستضافة هما الأساس لأي موقع إلكتروني، وفهم طريقة عملهم واختيار النوع المناسب بيفرق في سرعة الموقع واستقراره.
+        </p>
+
+        <h2>المراجع</h2>
+        <ul>
+            <li><a href="https://www.pearson.com" target="_blank">Computer Networks - Tanenbaum</a></li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Learn/Getting-started-with-the-web/How-the-web-works" target="_blank">MDN - How the web works</a></li>
+        </ul>
+    </div>
+
+    <script>
+        function welcomeMsg() {
+            var m = document.getElementById("msg");
+            m.innerHTML = "أهلاً بك في صفحة بحث استضافة المواقع والدومينات";
+            m.style.display = "block";
+        }
+
+        var toggled = false;
+        function changeColor() {
+            if (!toggled) {
+                document.body.style.backgroundColor = "#e8f5e9";
+                toggled = true;
+            } else {
+                document.body.style.backgroundColor = "#f0f8ff";
+                toggled = false;
+            }
+        }
+    </script>
+</body>
+</html>
